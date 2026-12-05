@@ -3,70 +3,291 @@
   "day": "Saturday 5 December 2026",
   "dayUpper": "SATURDAY 5 DECEMBER",
   "dayShort": "5 DEC",
-  "countLine": "22 STORIES · 5 CONTINENTS · ALL TIMES UTC",
+  "countLine": "21 STORIES · 5 CONTINENTS · ANY TIME ZONE",
   "numbers": [
-    { "v": "26", "l": "dead, Fujian fire", "n": 2 },
-    { "v": "19:00", "l": "UTC: Hasan execution set", "n": 7 },
-    { "v": "1.14M", "l": "Gambian voters", "n": 6 },
-    { "v": "6,750", "l": "Doha Forum delegates", "n": 8 },
-    { "v": "M6.4", "l": "quake, Fiji region", "n": 9 },
-    { "v": "3rd", "l": "night of Houthi fire", "n": 4 }
+    {
+      "v": "26",
+      "l": "dead, Fujian fire",
+      "n": 2
+    },
+    {
+      "v": "19:00",
+      "l": "UTC: Hasan execution set",
+      "n": 7
+    },
+    {
+      "v": "1.14M",
+      "l": "Gambian voters",
+      "n": 6
+    },
+    {
+      "v": "6,750",
+      "l": "Doha Forum delegates",
+      "n": 8
+    },
+    {
+      "v": "M6.4",
+      "l": "quake, Fiji region",
+      "n": 9
+    },
+    {
+      "v": "3rd",
+      "l": "night of Houthi fire",
+      "n": 4
+    }
   ],
   "stories": [
-    { "n": 1, "tier": "lead", "region": "Middle East", "topic": "Iran war", "art": "jet", "badge": "OVERNIGHT", "pin": "Iran",
+    {
+      "n": 1,
+      "tier": "lead",
+      "region": "Middle East",
+      "topic": "Iran war",
+      "art": "jet",
+      "badge": "OVERNIGHT",
+      "pin": "Iran",
       "headline": "US F-16 goes down near Hormuz; pilot rescued",
       "detail": "A drone boat picked up the pilot. An investigation is under way into enemy fire or a technical fault.",
-      "why": "Enemy fire or a technical fault is not settled.", "status": "CONFIRMED", "sources": "Al Jazeera · ABC · Times of Israel" },
-    { "n": 2, "tier": "lead", "region": "Asia", "topic": "China", "art": "tunnel", "badge": "26 DEAD", "pin": "China",
+      "why": "Enemy fire or a technical fault is not settled.",
+      "status": "CONFIRMED",
+      "sources": "Al Jazeera · ABC · Times of Israel"
+    },
+    {
+      "n": 2,
+      "tier": "lead",
+      "region": "Asia",
+      "topic": "China",
+      "art": "tunnel",
+      "badge": "26 DEAD",
+      "pin": "China",
       "headline": "Truck fire in Fujian tunnel kills 26",
       "detail": "A semi-trailer burned in the Jikeng tunnel at Fuding; four people were hospitalised. The fire is out.",
-      "why": "The cause is under investigation.", "status": "CONFIRMED", "sources": "ABC (CCTV) · The Star" },
-    { "n": 3, "tier": "lead", "region": "Asia", "topic": "Pakistan", "art": "mine", "badge": "HOSTAGES", "pin": "Pakistan",
+      "why": "The cause is under investigation.",
+      "status": "CONFIRMED",
+      "sources": "ABC (CCTV) · The Star"
+    },
+    {
+      "n": 3,
+      "tier": "lead",
+      "region": "Asia",
+      "topic": "Pakistan",
+      "art": "mine",
+      "badge": "HOSTAGES",
+      "pin": "Pakistan",
       "headline": "Hostages taken at Barrick's Reko Diq camp",
       "detail": "Balochistan says foreign nationals are among those held. A security operation is under way.",
-      "why": "The number of hostages has not been given.", "status": "CONFIRMED", "sources": "Al Jazeera · Dawn" },
-    { "n": 4, "tier": "pic", "region": "Middle East", "topic": "Saudi Arabia", "art": "missile", "badge": "3RD NIGHT", "pin": "Saudi",
+      "why": "The number of hostages has not been given.",
+      "status": "CONFIRMED",
+      "sources": "Al Jazeera · Dawn"
+    },
+    {
+      "n": 4,
+      "tier": "pic",
+      "region": "Middle East",
+      "topic": "Saudi Arabia",
+      "art": "missile",
+      "badge": "3RD NIGHT",
+      "pin": "Saudi",
       "headline": "Houthi missile aimed at Riyadh shot down",
-      "detail": "One ballistic missile intercepted.", "status": "CONFIRMED", "sources": "Al Jazeera · Times of Israel" },
-    { "n": 5, "tier": "pic", "region": "Europe", "topic": "Ukraine", "art": "strike", "badge": "KYIV", "pin": "Ukraine",
-      "headline": "Russian missiles and drones hit Kyiv overnight",
-      "detail": "At least 2 killed, 17 hurt, mayor says.", "status": "REPORTED", "sources": "Kyiv Independent" },
-    { "n": 6, "tier": "pic", "region": "Africa", "topic": "The Gambia", "art": "vote", "badge": "TODAY", "pin": "Gambia",
+      "detail": "One ballistic missile intercepted.",
+      "status": "CONFIRMED",
+      "sources": "Al Jazeera · Times of Israel"
+    },
+    {
+      "n": 5,
+      "tier": "pic",
+      "region": "Europe",
+      "topic": "Football",
+      "art": "soccer",
+      "badge": "12:30 GMT",
+      "pin": "UK",
+      "headline": "Chelsea host Liverpool in the Premier League",
+      "detail": "Kick-off 12:30 GMT at Stamford Bridge.",
+      "status": "TODAY",
+      "sources": "Al Jazeera"
+    },
+    {
+      "n": 6,
+      "tier": "pic",
+      "region": "Africa",
+      "topic": "The Gambia",
+      "art": "vote",
+      "badge": "TODAY",
+      "pin": "Gambia",
       "headline": "Gambians vote as Barrow seeks a third term",
-      "detail": "About 1.14M voters; polls 08:00-17:00 GMT.", "status": "TODAY", "sources": "Al Jazeera · Reuters" },
-    { "n": 7, "tier": "pic", "region": "North America", "topic": "US justice", "art": "gavel", "badge": "19:00 UTC", "pin": "USA",
+      "detail": "About 1.14M voters; polls 08:00-17:00 GMT.",
+      "status": "TODAY",
+      "sources": "Al Jazeera · Reuters"
+    },
+    {
+      "n": 7,
+      "tier": "pic",
+      "region": "North America",
+      "topic": "US justice",
+      "art": "gavel",
+      "badge": "19:00 UTC",
+      "pin": "USA",
       "headline": "Nidal Hasan firing squad set for 1 pm CST",
-      "detail": "Supreme Court declined to halt it Friday.", "status": "TODAY", "sources": "ABC · Al Jazeera · France 24" },
-    { "n": 8, "tier": "pic", "region": "Middle East", "topic": "Qatar", "art": "forum", "badge": "TODAY", "pin": "Qatar",
+      "detail": "Supreme Court declined to halt it Friday.",
+      "status": "TODAY",
+      "sources": "ABC · Al Jazeera · France 24"
+    },
+    {
+      "n": 8,
+      "tier": "pic",
+      "region": "Middle East",
+      "topic": "Qatar",
+      "art": "forum",
+      "badge": "TODAY",
+      "pin": "Qatar",
       "headline": "Doha Forum opens on global trust",
-      "detail": "About 6,750 delegates, 126 countries.", "status": "TODAY", "sources": "QNA · Qatar Living" },
-    { "n": 9, "tier": "pic", "region": "Oceania", "topic": "Pacific", "art": "quake", "badge": "M6.4", "pin": "Oceania",
+      "detail": "About 6,750 delegates, 126 countries.",
+      "status": "TODAY",
+      "sources": "QNA · Qatar Living"
+    },
+    {
+      "n": 9,
+      "tier": "pic",
+      "region": "Oceania",
+      "topic": "Pacific",
+      "art": "quake",
+      "badge": "M6.4",
+      "pin": "Oceania",
       "headline": "M6.4 earthquake strikes Fiji region",
-      "detail": "Green alert, no tsunami flag.", "status": "OFFICIAL", "sources": "USGS" },
-    { "n": 10, "tier": "pic", "region": "Oceania", "topic": "Australia", "art": "fire", "badge": "TASMANIA", "pin": "Australia",
+      "detail": "Saturday morning in Fiji; green alert, no tsunami flag.",
+      "status": "OFFICIAL",
+      "sources": "USGS"
+    },
+    {
+      "n": 10,
+      "tier": "pic",
+      "region": "Oceania",
+      "topic": "Australia",
+      "art": "fire",
+      "badge": "TASMANIA",
+      "pin": "Australia",
       "headline": "Tasmania bushfires continue",
-      "detail": "Triabunna fire about 1,500 ha.", "status": "REPORTED", "sources": "ABC · Tasmania Fire Service" },
-    { "n": 11, "tier": "pic", "region": "Middle East", "topic": "Israel", "art": "rally", "badge": "ISRAEL", "pin": "Middle East",
+      "detail": "Triabunna fire about 1,500 ha.",
+      "status": "REPORTED",
+      "sources": "ABC · Tasmania Fire Service"
+    },
+    {
+      "n": 11,
+      "tier": "pic",
+      "region": "Middle East",
+      "topic": "Israel",
+      "art": "rally",
+      "badge": "ISRAEL",
+      "pin": "Middle East",
       "headline": "Eisenkot reportedly to say he can govern",
-      "detail": "Channel 12: statement tonight or Sunday.", "status": "REPORTED", "sources": "Times of Israel" },
-    { "n": 12, "tier": "also", "region": "Europe", "topic": "Football", "headline": "Chelsea host Liverpool, 12:30 GMT", "status": "TODAY" },
-    { "n": 13, "tier": "also", "region": "Europe", "topic": "Football", "headline": "Women's WC play-offs: round 2 ends", "status": "TODAY" },
-    { "n": 14, "tier": "also", "region": "Europe", "topic": "Diplomacy", "headline": "Allies align before Russia talks", "status": "REPORTED" },
-    { "n": 15, "tier": "also", "region": "Europe", "topic": "AI", "headline": "King, tech firms set AI principles", "status": "REPORTED" },
-    { "n": 16, "tier": "also", "region": "Asia", "topic": "Gaza", "headline": "Probe urged into Gaza rubble scrap", "status": "REPORTED" },
-    { "n": 17, "tier": "also", "region": "Asia", "topic": "Thailand", "headline": "Bomb hits Pattani 7-Eleven, Thailand", "status": "REPORTED" },
-    { "n": 18, "tier": "also", "region": "Asia", "topic": "Russia", "headline": "M4.5 quake off Severo-Kurilsk, no tsunami", "status": "OFFICIAL" },
-    { "n": 19, "tier": "also", "region": "Oceania", "topic": "Australia", "headline": "Interior Australia heat up to 44C", "status": "REPORTED" },
-    { "n": 20, "tier": "also", "region": "Oceania", "topic": "Naoero", "headline": "Nauru requires HIV test from Fiji", "status": "REPORTED" },
-    { "n": 21, "tier": "also", "region": "N. America", "topic": "Film", "headline": "The Odyssey tops Critics Choice nods", "status": "REPORTED" },
-    { "n": 22, "tier": "also", "region": "N. America", "topic": "US", "headline": "Rubio counselor Dan Holler to resign", "status": "REPORTED" }
+      "detail": "Channel 12: statement tonight or Sunday.",
+      "status": "REPORTED",
+      "sources": "Times of Israel"
+    },
+    {
+      "n": 12,
+      "tier": "also",
+      "region": "Europe",
+      "topic": "Football",
+      "headline": "Women's WC play-offs: round 2 ends",
+      "status": "TODAY"
+    },
+    {
+      "n": 13,
+      "tier": "also",
+      "region": "Europe",
+      "topic": "Diplomacy",
+      "headline": "Allies align before Russia talks",
+      "status": "REPORTED"
+    },
+    {
+      "n": 14,
+      "tier": "also",
+      "region": "Europe",
+      "topic": "AI",
+      "headline": "King, tech firms set AI principles",
+      "status": "REPORTED"
+    },
+    {
+      "n": 15,
+      "tier": "also",
+      "region": "Asia",
+      "topic": "Gaza",
+      "headline": "Probe urged into Gaza rubble scrap",
+      "status": "REPORTED"
+    },
+    {
+      "n": 16,
+      "tier": "also",
+      "region": "Asia",
+      "topic": "Thailand",
+      "headline": "Bomb hits Pattani 7-Eleven, Thailand",
+      "status": "REPORTED"
+    },
+    {
+      "n": 17,
+      "tier": "also",
+      "region": "Asia",
+      "topic": "Russia",
+      "headline": "M4.5 quake off Severo-Kurilsk, no tsunami",
+      "status": "OFFICIAL"
+    },
+    {
+      "n": 18,
+      "tier": "also",
+      "region": "Oceania",
+      "topic": "Australia",
+      "headline": "Interior Australia heat up to 44C",
+      "status": "REPORTED"
+    },
+    {
+      "n": 19,
+      "tier": "also",
+      "region": "Oceania",
+      "topic": "Naoero",
+      "headline": "Nauru requires HIV test from Fiji",
+      "status": "REPORTED"
+    },
+    {
+      "n": 20,
+      "tier": "also",
+      "region": "N. America",
+      "topic": "Film",
+      "headline": "The Odyssey tops Critics Choice nods",
+      "status": "REPORTED"
+    },
+    {
+      "n": 21,
+      "tier": "also",
+      "region": "N. America",
+      "topic": "US",
+      "headline": "Rubio counselor Dan Holler to resign",
+      "status": "REPORTED"
+    }
   ],
   "excluded": [
-    { "item": "Bolton sentenced", "date": "4 Dec" },
-    { "item": "Sarov blast, 5 dead", "date": "4 Dec" },
-    { "item": "Nvidia misses SEC filing", "date": "4 Dec" },
-    { "item": "Kim Jong Un in China", "date": "1-3 Dec" },
-    { "item": "Tunisia boat, 23 dead", "date": "4 Dec" },
-    { "item": "Papua riots", "date": "2-4 Dec" }
+    {
+      "item": "Kyiv strike, 2 dead",
+      "date": "4 Dec evening"
+    },
+    {
+      "item": "Bolton sentenced",
+      "date": "4 Dec"
+    },
+    {
+      "item": "Sarov blast, 5 dead",
+      "date": "4 Dec"
+    },
+    {
+      "item": "Nvidia misses SEC filing",
+      "date": "4 Dec"
+    },
+    {
+      "item": "Kim Jong Un in China",
+      "date": "1-3 Dec"
+    },
+    {
+      "item": "Tunisia boat, 23 dead",
+      "date": "4 Dec"
+    }
   ]
 }

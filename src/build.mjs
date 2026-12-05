@@ -67,7 +67,7 @@ p{font-size:13px;line-height:1.2;color:var(--mut);margin-top:3px}.why{margin-top
 <div class="pics">${PICS.map(pic).join('')}</div>
 <div class="lower"><div class="map"><h4>WHERE IT HAPPENED</h4><svg viewBox="0 0 220 150">${CONTINENTS}${pins}</svg></div>
 <div class="also"><h4>ALSO ON ${esc(data.dayUpper)} · ${ALSO.length} MORE</h4><ul>${ALSO.map(also).join('')}</ul></div></div>
-<div class="dc"><b>DATE CHECK · NOT ${esc(data.dayShort)}, LEFT OUT:</b> ${excluded}. Each story happened, or was first reported, on ${esc(data.day)} in some time zone, or is scheduled for it. Original vector art, not photos.</div>
+<div class="dc"><b>DATE CHECK · NOT ${esc(data.dayShort)}, LEFT OUT:</b> ${excluded}. Each story is from ${esc(data.dayShort)} in some time zone or is scheduled for it. Original art, no photos.</div>
 </body></html>`;
 
 writeFileSync(join(here, 'page.html'), html);
