@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Saturday 5 December 2026 - the world in one day</title>
+<style>
+  :root { --ink: #14181f; --paper: #dfe6ef; --card: #ffffff; --red: #c8302a; --navy: #14233a; --muted: #5a6270; }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1024px; height: 1024px; background: var(--paper); font-family: "Segoe UI", Arial, sans-serif; color: var(--ink); overflow: hidden; }
+  header { height: 168px; background: var(--navy); color: #fff; padding: 22px 40px 0; position: relative; }
+  .kicker { font-size: 22px; letter-spacing: 5px; font-weight: 700; color: #f2b84b; }
+  h1 { font-family: Georgia, "Times New Roman", serif; font-size: 70px; line-height: 1.02; margin-top: 8px; font-weight: 700; white-space: nowrap; }
+  .sub { position: absolute; right: 40px; top: 22px; font-size: 17px; font-weight: 700; color: #cfd8e6; text-align: right; line-height: 1.25; letter-spacing: 1px; }
+  .grid { display: grid; grid-template-columns: repeat(3, 1fr); grid-template-rows: repeat(2, 1fr); gap: 20px; padding: 22px 28px 0; height: 784px; }
+  .card { background: var(--card); border-radius: 14px; overflow: hidden; display: flex; flex-direction: column; border: 3px solid var(--ink); }
+  .art { height: 150px; position: relative; border-bottom: 3px solid var(--ink); }
+  .art svg { width: 100%; height: 100%; display: block; }
+  .tag { position: absolute; left: 12px; top: 10px; background: var(--ink); color: #fff; font-size: 17px; font-weight: 800; letter-spacing: 2px; padding: 3px 10px; border-radius: 5px; }
+  .num { position: absolute; right: 12px; top: 8px; background: var(--red); color: #fff; font-size: 24px; font-weight: 800; padding: 1px 10px; border-radius: 6px; }
+  .body { padding: 12px 16px 10px; display: flex; flex-direction: column; flex: 1; }
+  h2 { font-family: Georgia, "Times New Roman", serif; font-size: 29px; line-height: 1.08; font-weight: 700; }
+  p { font-size: 20px; line-height: 1.22; color: var(--muted); margin-top: 8px; }
+  .src { margin-top: auto; font-size: 16px; font-weight: 700; color: #1f6b3a; letter-spacing: 1px; }
+  .src.rep { color: #a35a00; }
+  footer { position: absolute; left: 0; right: 0; bottom: 0; height: 42px; background: var(--ink); color: #e9e4d8; font-size: 19px; font-weight: 600; display: flex; align-items: center; justify-content: center; letter-spacing: .5px; }
+</style>
+</head>
+<body>
+<header>
+  <div class="kicker">THE WORLD IN ONE DAY</div>
+  <h1 id="date">Saturday 5 December 2026</h1>
+  <div class="sub" id="edition">EARLY EDITION<br>6 STORIES OF 5 DEC</div>
+</header>
+<main class="grid" id="grid"></main>
+<footer id="foot">Events of 5 December 2026, any time zone. Sources: AP, NBC, Bloomberg, CCTV, Reuters, SEC filing.</footer>
+<script>
+const art = {
+  jet: `<svg viewBox="0 0 320 150"><rect width="320" height="150" fill="#cfe3f2"/><rect y="104" width="320" height="46" fill="#2f6f9f"/><path d="M0 112 q40 -10 80 0 t80 0 t80 0 t80 0 v38 h-320z" fill="#245a82"/><g transform="translate(120 46) rotate(32)"><path d="M0 18 L62 4 L70 12 L40 22 L66 36 L58 40 L24 30 L10 40 L0 32z" fill="#4a5568" stroke="#14181f" stroke-width="3"/></g><path d="M178 78 q10 -26 6 -50" stroke="#14181f" stroke-width="7" fill="none" stroke-linecap="round" opacity=".55"/><circle cx="196" cy="102" r="12" fill="#e96a2c" stroke="#14181f" stroke-width="3"/><rect x="236" y="92" width="44" height="12" rx="6" fill="#14181f"/></svg>`,
+  strike: `<svg viewBox="0 0 320 150"><rect width="320" height="150" fill="#f1dcb8"/><path d="M0 118 L60 84 L110 108 L170 70 L230 104 L320 78 V150 H0z" fill="#b98a55" stroke="#14181f" stroke-width="3"/><g fill="#14181f"><rect x="212" y="62" width="30" height="16" rx="3"/><rect x="226" y="40" width="4" height="22"/></g><path d="M70 20 L130 70" stroke="#c8302a" stroke-width="6" stroke-linecap="round" stroke-dasharray="3 12"/><circle cx="140" cy="78" r="20" fill="#f2b84b" stroke="#14181f" stroke-width="3"/><circle cx="140" cy="78" r="9" fill="#c8302a"/></svg>`,
+  tunnel: `<svg viewBox="0 0 320 150"><rect width="320" height="150" fill="#7a8794"/><path d="M40 150 V76 a120 66 0 0 1 240 0 V150z" fill="#1d232b" stroke="#14181f" stroke-width="4"/><path d="M80 150 V86 a80 44 0 0 1 160 0 V150z" fill="#39424d"/><path d="M142 150 L156 112 L172 150z" fill="#6b7480"/><path d="M130 112 q10 -36 30 -50 q4 22 22 36 q-6 -8 -4 -28 q22 22 14 42z" fill="#f2b84b" stroke="#14181f" stroke-width="3"/><path d="M146 112 q8 -18 18 -26 q4 14 10 26z" fill="#e24a1f"/></svg>`,
+  mine: `<svg viewBox="0 0 320 150"><rect width="320" height="150" fill="#ead2a6"/><path d="M0 100 L70 58 L120 90 L190 40 L250 84 L320 56 V150 H0z" fill="#c59a62" stroke="#14181f" stroke-width="3"/><rect x="40" y="96" width="70" height="40" fill="#8a96a3" stroke="#14181f" stroke-width="3"/><rect x="58" y="108" width="14" height="28" fill="#14181f"/><g fill="#14181f"><circle cx="196" cy="98" r="9"/><rect x="188" y="108" width="16" height="26" rx="5"/><circle cx="228" cy="98" r="9"/><rect x="220" y="108" width="16" height="26" rx="5"/><circle cx="260" cy="98" r="9"/><rect x="252" y="108" width="16" height="26" rx="5"/></g><path d="M178 104 H280" stroke="#c8302a" stroke-width="5" stroke-dasharray="2 9" stroke-linecap="round"/></svg>`,
+  chip: `<svg viewBox="0 0 320 150"><rect width="320" height="150" fill="#16251d"/><rect x="96" y="30" width="128" height="90" rx="12" fill="#76b900" stroke="#14181f" stroke-width="4"/><g stroke="#14181f" stroke-width="5"><path d="M122 30 v-16 M160 30 v-16 M198 30 v-16 M122 120 v16 M160 120 v16 M198 120 v16 M96 58 h-16 M96 90 h-16 M224 58 h16 M224 90 h16"/></g><path d="M130 100 L160 46 L190 100z" fill="#14181f"/><rect x="156" y="66" width="8" height="18" fill="#76b900"/><rect x="156" y="90" width="8" height="8" fill="#76b900"/></svg>`,
+  fire: `<svg viewBox="0 0 320 150"><rect width="320" height="150" fill="#d8e3d0"/><rect y="112" width="320" height="38" fill="#7f8d6e"/><g stroke="#14181f" stroke-width="3"><path d="M40 112 V70 L66 52 L92 70 V112z" fill="#e9c58c"/><path d="M120 112 V74 L146 56 L172 74 V112z" fill="#e9c58c"/><path d="M200 112 V68 L226 50 L252 68 V112z" fill="#e9c58c"/></g><path d="M128 112 q-6 -26 8 -42 q2 14 12 20 q2 -14 12 -24 q14 26 -2 46z" fill="#e24a1f" stroke="#14181f" stroke-width="3"/><path d="M200 112 q-4 -20 6 -32 q2 10 10 14 q2 -10 8 -16 q10 20 -2 34z" fill="#f2b84b" stroke="#14181f" stroke-width="3"/><path d="M150 40 q-14 -20 4 -34 M214 34 q-12 -16 2 -28" stroke="#14181f" stroke-width="6" fill="none" opacity=".4" stroke-linecap="round"/></svg>`
+};
+const stories = [
+  { n: 1, tag: 'IRAN / US', art: 'jet', head: 'US F-16 lost over Strait of Hormuz', body: 'Pilot rescued by a drone boat. Pentagon suspects an Iranian missile.', src: 'REPORTED · AP, NBC', rep: true },
+  { n: 2, tag: 'HORMUZ', art: 'strike', head: 'US jets hit Iranian missile sites', body: 'Trump demands a lasting deal or fresh strikes. Strait still shut.', src: 'REPORTED · NBC, WaPo', rep: true },
+  { n: 3, tag: 'CHINA', art: 'tunnel', head: 'Truck fire in Fujian tunnel kills 22', body: 'Jikeng Tunnel on the Shenhai Expressway. 4 injured; cause under investigation.', src: 'CONFIRMED · CCTV, Bloomberg', rep: false },
+  { n: 4, tag: 'PAKISTAN', art: 'mine', head: 'Militants take hostages at Reko Diq mine', body: 'Barrick copper-gold site in Balochistan; foreigners among those held.', src: 'REPORTED · Reuters', rep: true },
+  { n: 5, tag: 'US TECH', art: 'chip', head: 'Nvidia misses its SEC filing deadline', body: 'Board probe finds weak internal controls. Filing notice posted to the SEC.', src: 'CONFIRMED · SEC filing', rep: false },
+  { n: 6, tag: 'NIGERIA', art: 'fire', head: 'Plateau attacks leave 30+ dead', body: 'Barkin Ladi and Bokkos; over 1,000 homes burned, residents say.', src: 'REPORTED · Vanguard, Tribune', rep: true }
+];
+const grid = document.getElementById('grid');
+for (const s of stories) {
+  const c = document.createElement('section');
+  c.className = 'card';
+  c.innerHTML = `<div class="art">${art[s.art]}<span class="tag">${s.tag}</span><span class="num">${s.n}</span></div>` +
+    `<div class="body"><h2>${s.head}</h2><p>${s.body}</p><div class="src${s.rep ? ' rep' : ''}">${s.src}</div></div>`;
+  grid.appendChild(c);
+}
+</script>
+</body>
+</html>
